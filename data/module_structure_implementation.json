@@ -1,0 +1,317 @@
+{
+  "implementation_date": "2025-08-12T23:12:01.350993",
+  "modules_processed": 11,
+  "total_backups_created": 0,
+  "standard_structure": {
+    "laboratorio": {
+      "subdirs": [
+        "nombre",
+        "imagenes",
+        "contenido"
+      ],
+      "description": "Actividades prácticas y laboratorios del módulo"
+    },
+    "recursos": {
+      "subdirs": [
+        "archivos_complementarios"
+      ],
+      "description": "Archivos complementarios y recursos adicionales"
+    },
+    "tareas": {
+      "subdirs": [
+        "nombre",
+        "imagenes",
+        "contenido"
+      ],
+      "description": "Tareas y asignaciones del módulo"
+    }
+  },
+  "detailed_reports": [
+    {
+      "module": "modulo-01-orientacion-perfil-metodologia",
+      "timestamp": "2025-08-12T23:12:01.288027",
+      "backup_created": false,
+      "backup_details": [],
+      "directories_created": [
+        "bootcamp\\modulo-01-orientacion-perfil-metodologia\\laboratorio",
+        "bootcamp\\modulo-01-orientacion-perfil-metodologia\\laboratorio\\nombre",
+        "bootcamp\\modulo-01-orientacion-perfil-metodologia\\laboratorio\\imagenes",
+        "bootcamp\\modulo-01-orientacion-perfil-metodologia\\laboratorio\\contenido",
+        "bootcamp\\modulo-01-orientacion-perfil-metodologia\\laboratorio\\README.md",
+        "bootcamp\\modulo-01-orientacion-perfil-metodologia\\recursos",
+        "bootcamp\\modulo-01-orientacion-perfil-metodologia\\recursos\\archivos_complementarios",
+        "bootcamp\\modulo-01-orientacion-perfil-metodologia\\recursos\\README.md",
+        "bootcamp\\modulo-01-orientacion-perfil-metodologia\\tareas",
+        "bootcamp\\modulo-01-orientacion-perfil-metodologia\\tareas\\nombre",
+        "bootcamp\\modulo-01-orientacion-perfil-metodologia\\tareas\\imagenes",
+        "bootcamp\\modulo-01-orientacion-perfil-metodologia\\tareas\\contenido",
+        "bootcamp\\modulo-01-orientacion-perfil-metodologia\\tareas\\README.md"
+      ],
+      "structure_implemented": [
+        "laboratorio",
+        "recursos",
+        "tareas"
+      ]
+    },
+    {
+      "module": "modulo-02-rol-arquitecto-ciclo-vida",
+      "timestamp": "2025-08-12T23:12:01.291998",
+      "backup_created": false,
+      "backup_details": [],
+      "directories_created": [
+        "bootcamp\\modulo-02-rol-arquitecto-ciclo-vida\\laboratorio",
+        "bootcamp\\modulo-02-rol-arquitecto-ciclo-vida\\laboratorio\\nombre",
+        "bootcamp\\modulo-02-rol-arquitecto-ciclo-vida\\laboratorio\\imagenes",
+        "bootcamp\\modulo-02-rol-arquitecto-ciclo-vida\\laboratorio\\contenido",
+        "bootcamp\\modulo-02-rol-arquitecto-ciclo-vida\\laboratorio\\README.md",
+        "bootcamp\\modulo-02-rol-arquitecto-ciclo-vida\\recursos",
+        "bootcamp\\modulo-02-rol-arquitecto-ciclo-vida\\recursos\\archivos_complementarios",
+        "bootcamp\\modulo-02-rol-arquitecto-ciclo-vida\\recursos\\README.md",
+        "bootcamp\\modulo-02-rol-arquitecto-ciclo-vida\\tareas",
+        "bootcamp\\modulo-02-rol-arquitecto-ciclo-vida\\tareas\\nombre",
+        "bootcamp\\modulo-02-rol-arquitecto-ciclo-vida\\tareas\\imagenes",
+        "bootcamp\\modulo-02-rol-arquitecto-ciclo-vida\\tareas\\contenido",
+        "bootcamp\\modulo-02-rol-arquitecto-ciclo-vida\\tareas\\README.md"
+      ],
+      "structure_implemented": [
+        "laboratorio",
+        "recursos",
+        "tareas"
+      ]
+    },
+    {
+      "module": "modulo-03-caracteristicas-patrones-arquitectonicos",
+      "timestamp": "2025-08-12T23:12:01.297424",
+      "backup_created": false,
+      "backup_details": [],
+      "directories_created": [
+        "bootcamp\\modulo-03-caracteristicas-patrones-arquitectonicos\\laboratorio",
+        "bootcamp\\modulo-03-caracteristicas-patrones-arquitectonicos\\laboratorio\\nombre",
+        "bootcamp\\modulo-03-caracteristicas-patrones-arquitectonicos\\laboratorio\\imagenes",
+        "bootcamp\\modulo-03-caracteristicas-patrones-arquitectonicos\\laboratorio\\contenido",
+        "bootcamp\\modulo-03-caracteristicas-patrones-arquitectonicos\\laboratorio\\README.md",
+        "bootcamp\\modulo-03-caracteristicas-patrones-arquitectonicos\\recursos",
+        "bootcamp\\modulo-03-caracteristicas-patrones-arquitectonicos\\recursos\\archivos_complementarios",
+        "bootcamp\\modulo-03-caracteristicas-patrones-arquitectonicos\\recursos\\README.md",
+        "bootcamp\\modulo-03-caracteristicas-patrones-arquitectonicos\\tareas",
+        "bootcamp\\modulo-03-caracteristicas-patrones-arquitectonicos\\tareas\\nombre",
+        "bootcamp\\modulo-03-caracteristicas-patrones-arquitectonicos\\tareas\\imagenes",
+        "bootcamp\\modulo-03-caracteristicas-patrones-arquitectonicos\\tareas\\contenido",
+        "bootcamp\\modulo-03-caracteristicas-patrones-arquitectonicos\\tareas\\README.md"
+      ],
+      "structure_implemented": [
+        "laboratorio",
+        "recursos",
+        "tareas"
+      ]
+    },
+    {
+      "module": "modulo-04-introduccion-cloud-computing",
+      "timestamp": "2025-08-12T23:12:01.306050",
+      "backup_created": false,
+      "backup_details": [],
+      "directories_created": [
+        "bootcamp\\modulo-04-introduccion-cloud-computing\\laboratorio",
+        "bootcamp\\modulo-04-introduccion-cloud-computing\\laboratorio\\nombre",
+        "bootcamp\\modulo-04-introduccion-cloud-computing\\laboratorio\\imagenes",
+        "bootcamp\\modulo-04-introduccion-cloud-computing\\laboratorio\\contenido",
+        "bootcamp\\modulo-04-introduccion-cloud-computing\\laboratorio\\README.md",
+        "bootcamp\\modulo-04-introduccion-cloud-computing\\recursos",
+        "bootcamp\\modulo-04-introduccion-cloud-computing\\recursos\\archivos_complementarios",
+        "bootcamp\\modulo-04-introduccion-cloud-computing\\recursos\\README.md",
+        "bootcamp\\modulo-04-introduccion-cloud-computing\\tareas",
+        "bootcamp\\modulo-04-introduccion-cloud-computing\\tareas\\nombre",
+        "bootcamp\\modulo-04-introduccion-cloud-computing\\tareas\\imagenes",
+        "bootcamp\\modulo-04-introduccion-cloud-computing\\tareas\\contenido",
+        "bootcamp\\modulo-04-introduccion-cloud-computing\\tareas\\README.md"
+      ],
+      "structure_implemented": [
+        "laboratorio",
+        "recursos",
+        "tareas"
+      ]
+    },
+    {
+      "module": "modulo-05-servicios-compute-aws",
+      "timestamp": "2025-08-12T23:12:01.311035",
+      "backup_created": false,
+      "backup_details": [],
+      "directories_created": [
+        "bootcamp\\modulo-05-servicios-compute-aws\\laboratorio",
+        "bootcamp\\modulo-05-servicios-compute-aws\\laboratorio\\nombre",
+        "bootcamp\\modulo-05-servicios-compute-aws\\laboratorio\\imagenes",
+        "bootcamp\\modulo-05-servicios-compute-aws\\laboratorio\\contenido",
+        "bootcamp\\modulo-05-servicios-compute-aws\\laboratorio\\README.md",
+        "bootcamp\\modulo-05-servicios-compute-aws\\recursos",
+        "bootcamp\\modulo-05-servicios-compute-aws\\recursos\\archivos_complementarios",
+        "bootcamp\\modulo-05-servicios-compute-aws\\recursos\\README.md",
+        "bootcamp\\modulo-05-servicios-compute-aws\\tareas",
+        "bootcamp\\modulo-05-servicios-compute-aws\\tareas\\nombre",
+        "bootcamp\\modulo-05-servicios-compute-aws\\tareas\\imagenes",
+        "bootcamp\\modulo-05-servicios-compute-aws\\tareas\\contenido",
+        "bootcamp\\modulo-05-servicios-compute-aws\\tareas\\README.md"
+      ],
+      "structure_implemented": [
+        "laboratorio",
+        "recursos",
+        "tareas"
+      ]
+    },
+    {
+      "module": "modulo-06-servicios-storage-database-aws",
+      "timestamp": "2025-08-12T23:12:01.319030",
+      "backup_created": false,
+      "backup_details": [],
+      "directories_created": [
+        "bootcamp\\modulo-06-servicios-storage-database-aws\\laboratorio",
+        "bootcamp\\modulo-06-servicios-storage-database-aws\\laboratorio\\nombre",
+        "bootcamp\\modulo-06-servicios-storage-database-aws\\laboratorio\\imagenes",
+        "bootcamp\\modulo-06-servicios-storage-database-aws\\laboratorio\\contenido",
+        "bootcamp\\modulo-06-servicios-storage-database-aws\\laboratorio\\README.md",
+        "bootcamp\\modulo-06-servicios-storage-database-aws\\recursos",
+        "bootcamp\\modulo-06-servicios-storage-database-aws\\recursos\\archivos_complementarios",
+        "bootcamp\\modulo-06-servicios-storage-database-aws\\recursos\\README.md",
+        "bootcamp\\modulo-06-servicios-storage-database-aws\\tareas",
+        "bootcamp\\modulo-06-servicios-storage-database-aws\\tareas\\nombre",
+        "bootcamp\\modulo-06-servicios-storage-database-aws\\tareas\\imagenes",
+        "bootcamp\\modulo-06-servicios-storage-database-aws\\tareas\\contenido",
+        "bootcamp\\modulo-06-servicios-storage-database-aws\\tareas\\README.md"
+      ],
+      "structure_implemented": [
+        "laboratorio",
+        "recursos",
+        "tareas"
+      ]
+    },
+    {
+      "module": "modulo-07-servicios-networking-aws",
+      "timestamp": "2025-08-12T23:12:01.325211",
+      "backup_created": false,
+      "backup_details": [],
+      "directories_created": [
+        "bootcamp\\modulo-07-servicios-networking-aws\\laboratorio",
+        "bootcamp\\modulo-07-servicios-networking-aws\\laboratorio\\nombre",
+        "bootcamp\\modulo-07-servicios-networking-aws\\laboratorio\\imagenes",
+        "bootcamp\\modulo-07-servicios-networking-aws\\laboratorio\\contenido",
+        "bootcamp\\modulo-07-servicios-networking-aws\\laboratorio\\README.md",
+        "bootcamp\\modulo-07-servicios-networking-aws\\recursos",
+        "bootcamp\\modulo-07-servicios-networking-aws\\recursos\\archivos_complementarios",
+        "bootcamp\\modulo-07-servicios-networking-aws\\recursos\\README.md",
+        "bootcamp\\modulo-07-servicios-networking-aws\\tareas",
+        "bootcamp\\modulo-07-servicios-networking-aws\\tareas\\nombre",
+        "bootcamp\\modulo-07-servicios-networking-aws\\tareas\\imagenes",
+        "bootcamp\\modulo-07-servicios-networking-aws\\tareas\\contenido",
+        "bootcamp\\modulo-07-servicios-networking-aws\\tareas\\README.md"
+      ],
+      "structure_implemented": [
+        "laboratorio",
+        "recursos",
+        "tareas"
+      ]
+    },
+    {
+      "module": "modulo-08-diseno-arquitecturas-resilientes",
+      "timestamp": "2025-08-12T23:12:01.331751",
+      "backup_created": false,
+      "backup_details": [],
+      "directories_created": [
+        "bootcamp\\modulo-08-diseno-arquitecturas-resilientes\\laboratorio",
+        "bootcamp\\modulo-08-diseno-arquitecturas-resilientes\\laboratorio\\nombre",
+        "bootcamp\\modulo-08-diseno-arquitecturas-resilientes\\laboratorio\\imagenes",
+        "bootcamp\\modulo-08-diseno-arquitecturas-resilientes\\laboratorio\\contenido",
+        "bootcamp\\modulo-08-diseno-arquitecturas-resilientes\\laboratorio\\README.md",
+        "bootcamp\\modulo-08-diseno-arquitecturas-resilientes\\recursos",
+        "bootcamp\\modulo-08-diseno-arquitecturas-resilientes\\recursos\\archivos_complementarios",
+        "bootcamp\\modulo-08-diseno-arquitecturas-resilientes\\recursos\\README.md",
+        "bootcamp\\modulo-08-diseno-arquitecturas-resilientes\\tareas",
+        "bootcamp\\modulo-08-diseno-arquitecturas-resilientes\\tareas\\nombre",
+        "bootcamp\\modulo-08-diseno-arquitecturas-resilientes\\tareas\\imagenes",
+        "bootcamp\\modulo-08-diseno-arquitecturas-resilientes\\tareas\\contenido",
+        "bootcamp\\modulo-08-diseno-arquitecturas-resilientes\\tareas\\README.md"
+      ],
+      "structure_implemented": [
+        "laboratorio",
+        "recursos",
+        "tareas"
+      ]
+    },
+    {
+      "module": "modulo-09-seguridad-compliance",
+      "timestamp": "2025-08-12T23:12:01.338342",
+      "backup_created": false,
+      "backup_details": [],
+      "directories_created": [
+        "bootcamp\\modulo-09-seguridad-compliance\\laboratorio",
+        "bootcamp\\modulo-09-seguridad-compliance\\laboratorio\\nombre",
+        "bootcamp\\modulo-09-seguridad-compliance\\laboratorio\\imagenes",
+        "bootcamp\\modulo-09-seguridad-compliance\\laboratorio\\contenido",
+        "bootcamp\\modulo-09-seguridad-compliance\\laboratorio\\README.md",
+        "bootcamp\\modulo-09-seguridad-compliance\\recursos",
+        "bootcamp\\modulo-09-seguridad-compliance\\recursos\\archivos_complementarios",
+        "bootcamp\\modulo-09-seguridad-compliance\\recursos\\README.md",
+        "bootcamp\\modulo-09-seguridad-compliance\\tareas",
+        "bootcamp\\modulo-09-seguridad-compliance\\tareas\\nombre",
+        "bootcamp\\modulo-09-seguridad-compliance\\tareas\\imagenes",
+        "bootcamp\\modulo-09-seguridad-compliance\\tareas\\contenido",
+        "bootcamp\\modulo-09-seguridad-compliance\\tareas\\README.md"
+      ],
+      "structure_implemented": [
+        "laboratorio",
+        "recursos",
+        "tareas"
+      ]
+    },
+    {
+      "module": "modulo-10-optimizacion-costos",
+      "timestamp": "2025-08-12T23:12:01.344399",
+      "backup_created": false,
+      "backup_details": [],
+      "directories_created": [
+        "bootcamp\\modulo-10-optimizacion-costos\\laboratorio",
+        "bootcamp\\modulo-10-optimizacion-costos\\laboratorio\\nombre",
+        "bootcamp\\modulo-10-optimizacion-costos\\laboratorio\\imagenes",
+        "bootcamp\\modulo-10-optimizacion-costos\\laboratorio\\contenido",
+        "bootcamp\\modulo-10-optimizacion-costos\\laboratorio\\README.md",
+        "bootcamp\\modulo-10-optimizacion-costos\\recursos",
+        "bootcamp\\modulo-10-optimizacion-costos\\recursos\\archivos_complementarios",
+        "bootcamp\\modulo-10-optimizacion-costos\\recursos\\README.md",
+        "bootcamp\\modulo-10-optimizacion-costos\\tareas",
+        "bootcamp\\modulo-10-optimizacion-costos\\tareas\\nombre",
+        "bootcamp\\modulo-10-optimizacion-costos\\tareas\\imagenes",
+        "bootcamp\\modulo-10-optimizacion-costos\\tareas\\contenido",
+        "bootcamp\\modulo-10-optimizacion-costos\\tareas\\README.md"
+      ],
+      "structure_implemented": [
+        "laboratorio",
+        "recursos",
+        "tareas"
+      ]
+    },
+    {
+      "module": "modulo-11-desarrollo-empleabilidad",
+      "timestamp": "2025-08-12T23:12:01.350645",
+      "backup_created": false,
+      "backup_details": [],
+      "directories_created": [
+        "bootcamp\\modulo-11-desarrollo-empleabilidad\\laboratorio",
+        "bootcamp\\modulo-11-desarrollo-empleabilidad\\laboratorio\\nombre",
+        "bootcamp\\modulo-11-desarrollo-empleabilidad\\laboratorio\\imagenes",
+        "bootcamp\\modulo-11-desarrollo-empleabilidad\\laboratorio\\contenido",
+        "bootcamp\\modulo-11-desarrollo-empleabilidad\\laboratorio\\README.md",
+        "bootcamp\\modulo-11-desarrollo-empleabilidad\\recursos",
+        "bootcamp\\modulo-11-desarrollo-empleabilidad\\recursos\\archivos_complementarios",
+        "bootcamp\\modulo-11-desarrollo-empleabilidad\\recursos\\README.md",
+        "bootcamp\\modulo-11-desarrollo-empleabilidad\\tareas",
+        "bootcamp\\modulo-11-desarrollo-empleabilidad\\tareas\\nombre",
+        "bootcamp\\modulo-11-desarrollo-empleabilidad\\tareas\\imagenes",
+        "bootcamp\\modulo-11-desarrollo-empleabilidad\\tareas\\contenido",
+        "bootcamp\\modulo-11-desarrollo-empleabilidad\\tareas\\README.md"
+      ],
+      "structure_implemented": [
+        "laboratorio",
+        "recursos",
+        "tareas"
+      ]
+    }
+  ]
+}

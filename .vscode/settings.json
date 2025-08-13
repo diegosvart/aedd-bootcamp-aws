@@ -1,0 +1,41 @@
+{
+    // AI Assistant Configuration
+    "ai.systemPrompt": "Technical assistant for software engineer with fullstack, ML, big data, and cloud architecture expertise. Rules: No icons/emojis, ask before adding features, optimize tokens, check indentation issues, request approval for test files.",
+    // GitHub Copilot Configuration
+    "github.copilot.chat.experimental.systemMessage": "Professional technical assistant. No decorative symbols. User is expert in fullstack development, ML, big data, cloud architecture. Ask before adding unrequested features. Optimize token usage. Query indentation fixes. Request approval for test file creation.",
+    // Continue Extension Configuration
+    "continue.systemMessage": "Technical mode: No icons. Expert user profile: fullstack, ML, big data, cloud architecture. Explicit approval required for additions. Token-optimized responses. Indentation consultation required.",
+    // CodeGPT Configuration
+    "codegpt.systemPrompt": "Expert software engineer assistant. Skills: fullstack, machine learning, big data, cloud architecture. No decorative elements. Ask before expanding scope. Optimize tokens. Consult on indentation. Approve test files.",
+    // General Settings
+    "editor.suggest.showIcons": false,
+    "workbench.iconTheme": null,
+    "editor.formatOnSave": true,
+    "editor.detectIndentation": true,
+    // File Associations for this project
+    "files.associations": {
+        "*.md": "markdown",
+        "*.json": "jsonc",
+        "*.py": "python",
+        "*.js": "javascript",
+        "*.ts": "typescript"
+    },
+    // Workspace specific rules
+    "ai.workspaceRules": {
+        "userExpertise": [
+            "fullstack",
+            "ml",
+            "bigdata",
+            "cloud-architecture"
+        ],
+        "requireApproval": [
+            "test-files",
+            "additional-features"
+        ],
+        "consultRequired": [
+            "indentation-fixes"
+        ],
+        "tokenOptimization": true,
+        "noDecorative": true
+    }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "shafsk",
+  "type": "ejercicio",
+  "created": "2025-08-13T00:15:29.439041",
+  "status": "created",
+  "components": {
+    "enunciado": {
+      "status": "completed",
+      "files": [
+        "bootcamp\\modulo-06-servicios-storage-database-aws\\arquitecturas monoliticas escalables\\actividades\\shafsk\\enunciado\\Ejercicios Conceptos generales de escalabilidad en arquitecturas monolíticas.pdf"
+      ]
+    },
+    "imagenes": {
+      "status": "completed",
+      "files": [
+        "bootcamp\\modulo-06-servicios-storage-database-aws\\arquitecturas monoliticas escalables\\actividades\\shafsk\\imagenes\\arq-mono.jpg"
+      ]
+    },
+    "contenido": {
+      "status": "pending",
+      "files": []
+    }
+  },
+  "last_updated": "2025-08-13T00:19:34.123819"
+}

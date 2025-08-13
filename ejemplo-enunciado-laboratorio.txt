@@ -1,0 +1,125 @@
+# ENUNCIADO DE LABORATORIO - MÓDULO AWS
+
+**LABORATORIO N°1: CONFIGURACIÓN DE EC2 Y S3**
+
+---
+
+## OBJETIVOS DEL LABORATORIO
+
+Al finalizar este laboratorio, el estudiante será capaz de:
+
+1. Crear y configurar una instancia EC2
+2. Establecer una conexión SSH segura 
+3. Crear un bucket S3 y configurar permisos
+4. Implementar una aplicación web básica
+
+---
+
+## MATERIALES NECESARIOS
+
+- Cuenta AWS (se proporcionará acceso temporal)
+- Terminal SSH (PuTTY en Windows, Terminal en Mac/Linux)
+- Editor de texto
+- Navegador web
+
+---
+
+## PROCEDIMIENTO PASO A PASO
+
+### PARTE 1: CONFIGURACIÓN DE EC2
+
+**Paso 1.1** - Acceso a la Consola AWS
+- Ingresar a la consola de AWS con credenciales proporcionadas
+- Navegar al servicio EC2
+
+**Paso 1.2** - Lanzamiento de Instancia
+- Seleccionar AMI: Amazon Linux 2
+- Tipo de instancia: t2.micro (capa gratuita)
+- Configurar security group con puertos 22 y 80 abiertos
+
+**Paso 1.3** - Configuración de Claves
+- Crear nuevo par de claves SSH
+- Descargar archivo .pem
+- Configurar permisos del archivo
+
+### PARTE 2: CONFIGURACIÓN DE S3
+
+**Paso 2.1** - Creación de Bucket
+- Navegar al servicio S3
+- Crear bucket con nombre único
+- Configurar región us-east-1
+
+**Paso 2.2** - Configuración de Permisos
+- Deshabilitar "Block all public access"
+- Configurar bucket policy básica
+- Habilitar static website hosting
+
+### PARTE 3: INTEGRACIÓN Y PRUEBAS
+
+**Paso 3.1** - Conexión SSH a EC2
+- Conectar via SSH usando la clave privada
+- Actualizar paquetes del sistema
+- Instalar servidor web (Apache/nginx)
+
+**Paso 3.2** - Despliegue de Aplicación
+- Crear página web simple
+- Subir archivos estáticos a S3
+- Configurar EC2 para servir contenido dinámico
+
+---
+
+## ENTREGABLES
+
+1. **Screenshot de instancia EC2** funcionando
+2. **URL del bucket S3** con contenido accesible
+3. **Código fuente** de la aplicación web
+4. **Reporte técnico** (1-2 páginas) explicando:
+   - Configuraciones realizadas
+   - Problemas encontrados y soluciones
+   - Mejoras propuestas a la arquitectura
+
+---
+
+## CRITERIOS DE EVALUACIÓN
+
+**CONFIGURACIÓN TÉCNICA (70%)**
+- EC2 correctamente configurada: 30%
+- S3 funcional con permisos apropiados: 25%  
+- Integración exitosa: 15%
+
+**DOCUMENTACIÓN (20%)**
+- Reporte técnico completo y claro
+- Screenshots de evidencia
+
+**BUENAS PRÁCTICAS (10%)**
+- Seguimiento de principios de seguridad
+- Limpieza de recursos al finalizar
+
+---
+
+## TIEMPO ESTIMADO
+
+- **Configuración inicial**: 45 minutos
+- **Desarrollo de aplicación**: 60 minutos  
+- **Pruebas y documentación**: 30 minutos
+- **TOTAL**: 2 horas y 15 minutos
+
+---
+
+## RECURSOS DE APOYO
+
+- Documentación oficial AWS EC2: https://docs.aws.amazon.com/ec2/
+- Guía de S3: https://docs.aws.amazon.com/s3/
+- Troubleshooting SSH: [ver material complementario]
+
+---
+
+**IMPORTANTE**: Al finalizar el laboratorio, asegurase de:
+- Terminar las instancias EC2
+- Eliminar contenido del bucket S3
+- Verificar que no hayan cargos pendientes
+
+---
+
+*Este laboratorio forma parte del Módulo 5: Servicios Compute AWS*  
+*Versión 1.0 - Agosto 2025*

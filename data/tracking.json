@@ -1,0 +1,330 @@
+{
+  "bootcamp_info": {
+    "start_date": "2025-08-01",
+    "total_classes": 10,
+    "total_hours_planned": 80,
+    "total_hours_completed": 0
+  },
+  "sessions": {
+    "clase-01": {
+      "title": "Introducción a Cloud Computing y AWS",
+      "module": "Fundamentos",
+      "status": "pending",
+      "created_date": null,
+      "start_time": null,
+      "end_time": null,
+      "duration_minutes": 0,
+      "completion_percentage": 0,
+      "topics_completed": [],
+      "topics_pending": [
+        "Conceptos básicos de cloud computing",
+        "Servicios principales de AWS",
+        "Modelos de servicio (IaaS, PaaS, SaaS)",
+        "Modelo de responsabilidad compartida"
+      ],
+      "labs_completed": [],
+      "notes_file": "./clases/clase-01/notas.md",
+      "evidence_folder": "./clases/clase-01/capturas/"
+    },
+    "clase-02": {
+      "title": "Consola de AWS y CLI",
+      "module": "Fundamentos",
+      "status": "pending",
+      "created_date": null,
+      "start_time": null,
+      "end_time": null,
+      "duration_minutes": 0,
+      "completion_percentage": 0,
+      "topics_completed": [],
+      "topics_pending": [
+        "Navegación en AWS Management Console",
+        "Configuración de AWS CLI",
+        "Primeros comandos básicos"
+      ],
+      "labs_completed": [],
+      "notes_file": "./clases/clase-02/notas.md",
+      "evidence_folder": "./clases/clase-02/capturas/"
+    },
+    "clase-11": {
+      "class_id": "clase-11",
+      "title": "Servicios de Aplicaciones",
+      "module": "Servicios de Aplicaciones",
+      "status": "imported",
+      "creation_date": "2025-08-01",
+      "start_time": null,
+      "end_time": null,
+      "duration_minutes": 0,
+      "completion_percentage": 0,
+      "topics_completed": [
+        "arquitecturas basicas orientadas a mensajes"
+      ],
+      "topics_pending": [
+        "Conceptos de configuración",
+        "Laboratorio practico de gestión",
+        "Laboratorio practico de monitoreo",
+        "Laboratorio practico de configuración",
+        "Conceptos de redes",
+        "Conceptos de gestión",
+        "Laboratorio practico de redes",
+        "Conceptos de monitoreo",
+        "Laboratorio practico de seguridad",
+        "Conceptos de almacenamiento",
+        "Laboratorio practico de almacenamiento",
+        "Conceptos de seguridad"
+      ],
+      "notes": "",
+      "lab_completed": false,
+      "content_analysis": [
+        {
+          "class_id": "clase-11",
+          "analysis_date": "2025-08-01T22:45:38.781776",
+          "content_source": "test-document.txt",
+          "extracted_concepts": [
+            {
+              "concept": "SNS",
+              "context": "# Documento de Prueba: Arquitecturas Básicas con SNS y SQS",
+              "frequency": 12
+            },
+            {
+              "concept": "SQS",
+              "context": "# Documento de Prueba: Arquitecturas Básicas con SNS y SQS",
+              "frequency": 11
+            },
+            {
+              "concept": "Region",
+              "context": "aws sns subscribe --topic-arn arn:aws:sns:region:account:OrderProcessing --protocol sqs --notification-endpoint arn:aws:sqs:region:account:order-queue",
+              "frequency": 2
+            },
+            {
+              "concept": "CloudWatch",
+              "context": "2. **Monitoreo**: Usar CloudWatch para monitorear métricas",
+              "frequency": 1
+            }
+          ],
+          "suggested_topics": [
+            "Conceptos de configuración",
+            "Laboratorio practico de gestión",
+            "Laboratorio practico de monitoreo",
+            "Laboratorio practico de configuración",
+            "Conceptos de redes",
+            "Conceptos de gestión",
+            "Laboratorio practico de redes",
+            "Conceptos de monitoreo"
+          ],
+          "practical_steps": [
+            {
+              "step_number": 1,
+              "description": "- **Visibility Timeout**: Tiempo en que un mensaje no es visible después de ser leído",
+              "context_line": 28
+            },
+            {
+              "step_number": 2,
+              "description": "La combinación de SNS y SQS permite crear arquitecturas robustas y escalables:",
+              "context_line": 34
+            },
+            {
+              "step_number": 3,
+              "description": "3. **Configuración de DLQ**: Configurar dead letter queues apropiadamente",
+              "context_line": 65
+            },
+            {
+              "step_number": 4,
+              "description": "### Ejercicio 1: Crear Topic SNS",
+              "context_line": 70
+            },
+            {
+              "step_number": 5,
+              "description": "### Ejercicio 2: Crear Cola SQS",
+              "context_line": 75
+            }
+          ],
+          "lab_suggestions": [
+            {
+              "name": "Laboratorio S3",
+              "description": "Practica hands-on basada en el contenido analizado",
+              "estimated_time": "30-60 minutos"
+            },
+            {
+              "name": "Laboratorio VPC",
+              "description": "Practica hands-on basada en el contenido analizado",
+              "estimated_time": "30-60 minutos"
+            }
+          ]
+        },
+        {
+          "class_id": "clase-11",
+          "analysis_date": "2025-08-03T08:50:05.570975",
+          "content_source": "clases\\clase-11\\material-carga\\capa-gratuita-notificacion-aws.md",
+          "extracted_concepts": [
+            {
+              "concept": "SQS",
+              "context": "Un aspecto fundamental de las arquitecturas modernas en la nube es la combinación estratégica de patrones de comunicación. Aunque los clientes de usuario final suelen interactuar con los servicios de ",
+              "frequency": 35
+            },
+            {
+              "concept": "SNS",
+              "context": "Un aspecto fundamental de las arquitecturas modernas en la nube es la combinación estratégica de patrones de comunicación. Aunque los clientes de usuario final suelen interactuar con los servicios de ",
+              "frequency": 27
+            },
+            {
+              "concept": "Lambda",
+              "context": "Un aspecto fundamental de las arquitecturas modernas en la nube es la combinación estratégica de patrones de comunicación. Aunque los clientes de usuario final suelen interactuar con los servicios de ",
+              "frequency": 17
+            },
+            {
+              "concept": "API Gateway",
+              "context": "Un aspecto fundamental de las arquitecturas modernas en la nube es la combinación estratégica de patrones de comunicación. Aunque los clientes de usuario final suelen interactuar con los servicios de ",
+              "frequency": 14
+            },
+            {
+              "concept": "Region",
+              "context": "servicio receptor (SQS, Lambda) incurrirá en sus propios cargos, y, lo que es crucial, se pueden aplicar cargos por transferencia de datos entre servicios.  Esto significa que una entrega de SNS apare",
+              "frequency": 8
+            },
+            {
+              "concept": "EC2",
+              "context": "Transferencia de Datos: Los datos transferidos a SNS son gratuitos. La transferencia de datos entre SNS y Amazon EC2 dentro de la misma región también es gratuita.  Los nuevos clientes de AWS reciben ",
+              "frequency": 7
+            },
+            {
+              "concept": "CloudWatch",
+              "context": "Dado el modelo de pago por uso de AWS, los cargos se acumulan inmediatamente una vez que se exceden los límites de la Capa Gratuita.  Por lo tanto, es fundamental que los usuarios monitoreen regularme",
+              "frequency": 2
+            },
+            {
+              "concept": "RDS",
+              "context": "AWS AppSync es un servicio de gestión de API totalmente gestionado a nivel empresarial para construir API GraphQL y Pub/Sub.  Conecta aplicaciones a eventos, datos y modelos de IA en tiempo real.  Per",
+              "frequency": 1
+            },
+            {
+              "concept": "DynamoDB",
+              "context": "AWS AppSync es un servicio de gestión de API totalmente gestionado a nivel empresarial para construir API GraphQL y Pub/Sub.  Conecta aplicaciones a eventos, datos y modelos de IA en tiempo real.  Per",
+              "frequency": 1
+            }
+          ],
+          "suggested_topics": [
+            "Laboratorio practico de configuración",
+            "Conceptos de monitoreo",
+            "Laboratorio practico de seguridad",
+            "Conceptos de redes",
+            "Conceptos de gestión",
+            "Conceptos de almacenamiento",
+            "Laboratorio practico de redes",
+            "Laboratorio practico de monitoreo",
+            "Laboratorio practico de almacenamiento",
+            "Conceptos de seguridad",
+            "Laboratorio practico de gestión",
+            "Conceptos de configuración"
+          ],
+          "practical_steps": [
+            {
+              "step_number": 1,
+              "description": "Amazon EventBridge es un servicio de bus de eventos sin servidor que simplifica la conexión de aplicaciones con datos de diversas fuentes, incluyendo servicios de AWS, aplicaciones SaaS y aplicaciones personalizadas.  Funciona como un enrutador de eventos, entregando un flujo de datos en tiempo real a objetivos como AWS Lambda, SNS o SQS, basándose en reglas de enrutamiento predefinidas.  EventBridge permite construir arquitecturas orientadas a eventos que son débilmente acopladas y distribuidas, mejorando la agilidad y la capacidad de escalar y fallar de forma independiente.  El servicio también incluye EventBridge Scheduler para crear eventos programados y Schema Registry para gestionar esquemas de eventos.",
+              "context_line": 99
+            },
+            {
+              "step_number": 2,
+              "description": "Eventos de datos de AWS opt-in, eventos personalizados, eventos de socios: $1.00 por millón de eventos (después de la capa gratuita, si aplica, no se indica explícitamente como capa gratuita para estos).",
+              "context_line": 107
+            },
+            {
+              "step_number": 3,
+              "description": "Amazon API Gateway es un servicio totalmente gestionado que permite a los desarrolladores crear, publicar, mantener, monitorear y asegurar APIs a cualquier escala.  Sirve como una \"puerta de entrada\" para que las aplicaciones accedan a datos, lógica de negocio o funcionalidad de servicios de back-end.  API Gateway soporta API REST, API HTTP y API WebSocket.  Las API WebSocket, en particular, permiten la comunicación persistente y bidireccional, lo que las hace adecuadas para notificaciones en tiempo real y aplicaciones interactivas.  API Gateway, junto con la integración de AWS Lambda, proporciona una solución totalmente gestionada para manejar cargas ascendentes pronunciadas en enfoques sin servidor.",
+              "context_line": 139
+            },
+            {
+              "step_number": 4,
+              "description": "Nota Importante: Después de 12 meses o si el uso excede los límites, se aplican las tarifas estándar de pago por uso.",
+              "context_line": 151
+            },
+            {
+              "step_number": 5,
+              "description": "Aunque API Gateway es un servicio síncrono en su núcleo (para API REST/HTTP), es un componente crítico para habilitar patrones de notificación asíncronos para los usuarios finales. Actúa como el punto de entrada síncrono inicial para las solicitudes del cliente, que luego pueden activar un flujo de trabajo desacoplado y asíncrono en el back-end (por ejemplo, a través de Lambda, SQS, SNS).  Sus capacidades de WebSocket soportan directamente notificaciones asíncronas bidireccionales en tiempo real a los clientes. La generosa capa gratuita permite a los desarrolladores construir API robustas y escalables orientadas al usuario que se integran sin problemas con sistemas asíncronos internos sin preocupaciones de costes inmediatos.",
+              "context_line": 155
+            },
+            {
+              "step_number": 6,
+              "description": "A diferencia de algunas capas \"siempre gratuitas\", la capa gratuita de API Gateway es una oferta promocional para nuevos clientes, con una duración de hasta 12 meses.  Esto implica que, si bien es excelente para el desarrollo inicial y las pruebas de concepto, los arquitectos deben planificar los costes después del período de 12 meses. Esta limitación fomenta la creación rápida de prototipos y la implementación, pero también exige una comprensión clara del modelo de precios para las cargas de trabajo de producción. Esto empuja sutilmente a los usuarios a evaluar la rentabilidad a largo plazo de su uso de la API y, potencialmente, a optimizar las solicitudes o considerar arquitecturas alternativas si los costes se vuelven prohibitivos después de la capa gratuita.",
+              "context_line": 157
+            },
+            {
+              "step_number": 7,
+              "description": "Duración: Expira automáticamente después de 12 meses.",
+              "context_line": 170
+            },
+            {
+              "step_number": 8,
+              "description": "Nota Importante: A partir del 15 de julio de 2025, los nuevos clientes de AWS pueden recibir hasta $200 en créditos de la Capa Gratuita de AWS que se pueden aplicar a AppSync durante 6 meses, y luego se aplican a planes de pago durante 12 meses.  Los mensajes en tiempo real de entrada y salida se cobran por cada carga útil de 5 KB de datos entregados. Por ejemplo, una carga útil de 8 KB se mide como dos operaciones.",
+              "context_line": 178
+            },
+            {
+              "step_number": 9,
+              "description": "Esta distinción en la duración de la gratuidad revela una estrategia de AWS. La capa gratuita de 12 meses está diseñada para incentivar la adopción y la experimentación por parte de nuevos clientes, permitiéndoles construir y probar aplicaciones sin costes iniciales. Sin embargo, la transición al modelo de pago por uso después de este período significa que la planificación de costes a largo plazo es esencial para las cargas de trabajo de producción. Los componentes \"Siempre Gratuitos\", por otro lado, están diseñados para fomentar la adopción de patrones arquitectónicos fundamentales (como la arquitectura orientada a eventos con EventBridge) como una línea base de bajo coste para todos los usuarios, independientemente de la antigüedad de la cuenta. Esta doble estrategia apoya tanto la incorporación inicial como las mejores prácticas arquitectónicas sostenidas.",
+              "context_line": 198
+            },
+            {
+              "step_number": 10,
+              "description": "Dado el modelo de pago por uso de AWS, los cargos se acumulan inmediatamente una vez que se exceden los límites de la Capa Gratuita.  Por lo tanto, es fundamental que los usuarios monitoreen regularmente su uso de la Capa Gratuita de AWS a través de la Consola de Administración de AWS para rastrear el consumo frente a los límites. Se recomienda encarecidamente configurar alarmas de facturación en AWS CloudWatch para recibir notificaciones cuando el uso se acerque o exceda los umbrales de la Capa Gratuita.",
+              "context_line": 206
+            }
+          ],
+          "lab_suggestions": [
+            {
+              "name": "Laboratorio EC2",
+              "description": "Practica hands-on basada en el contenido analizado",
+              "estimated_time": "30-60 minutos"
+            },
+            {
+              "name": "Laboratorio VPC",
+              "description": "Practica hands-on basada en el contenido analizado",
+              "estimated_time": "30-60 minutos"
+            },
+            {
+              "name": "Laboratorio IAM",
+              "description": "Practica hands-on basada en el contenido analizado",
+              "estimated_time": "30-60 minutos"
+            },
+            {
+              "name": "Laboratorio RDS",
+              "description": "Practica hands-on basada en el contenido analizado",
+              "estimated_time": "30-60 minutos"
+            }
+          ]
+        }
+      ],
+      "created_date": "2025-08-03"
+    }
+  },
+  "modules": {
+    "Fundamentos": {
+      "total_classes": 2,
+      "completed_classes": 0,
+      "completion_percentage": 0,
+      "total_hours": 0
+    },
+    "Computacion": {
+      "total_classes": 2,
+      "completed_classes": 0,
+      "completion_percentage": 0,
+      "total_hours": 0
+    },
+    "Almacenamiento": {
+      "total_classes": 2,
+      "completed_classes": 0,
+      "completion_percentage": 0,
+      "total_hours": 0
+    },
+    "Redes": {
+      "total_classes": 2,
+      "completed_classes": 0,
+      "completion_percentage": 0,
+      "total_hours": 0
+    },
+    "Monitoreo": {
+      "total_classes": 2,
+      "completed_classes": 0,
+      "completion_percentage": 0,
+      "total_hours": 0
+    }
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "aws_services_comprehensive": {
+    "compute": {
+      "ec2": {
+        "name": "Amazon Elastic Compute Cloud",
+        "category": "Computación",
+        "description": "Capacidad de computación redimensionable en la nube con instancias virtuales",
+        "key_concepts": ["instancias", "AMI", "tipos de instancia", "security groups", "key pairs", "elastic IP"],
+        "use_cases": ["aplicaciones web", "procesamiento batch", "high performance computing", "gaming"],
+        "architectures": ["aplicaciones de 3 capas", "microservicios", "auto scaling", "load balancing"],
+        "related_services": ["VPC", "EBS", "EFS", "Route 53", "CloudWatch", "Auto Scaling", "ELB"],
+        "class_contexts": {
+          "fundamental": "Introducción a Computación en la Nube con EC2",
+          "intermediate": "Arquitecturas Escalables con Amazon EC2",
+          "advanced": "Optimización y Alta Disponibilidad en EC2"
+        }
+      },
+      "lambda": {
+        "name": "AWS Lambda",
+        "category": "Computación Serverless",
+        "description": "Servicio de computación sin servidor que ejecuta código en respuesta a eventos",
+        "key_concepts": ["funciones lambda", "triggers", "runtime", "layers", "cold start", "concurrency"],
+        "use_cases": ["API backends", "procesamiento de datos", "automatización", "webhooks"],
+        "architectures": ["serverless", "event-driven", "microservicios", "API Gateway + Lambda"],
+        "related_services": ["API Gateway", "S3", "DynamoDB", "SNS", "SQS", "CloudWatch"],
+        "class_contexts": {
+          "fundamental": "Introducción a Computación Serverless con Lambda",
+          "intermediate": "Arquitecturas Event-Driven con AWS Lambda",
+          "advanced": "Optimización de Performance en Lambda"
+        }
+      },
+      "ecs": {
+        "name": "Amazon Elastic Container Service",
+        "category": "Contenedores",
+        "description": "Servicio de orquestación de contenedores altamente escalable y de alto rendimiento",
+        "key_concepts": ["containers", "tasks", "services", "clusters", "Fargate", "EC2 launch type"],
+        "use_cases": ["microservicios", "aplicaciones web", "batch processing", "machine learning"],
+        "architectures": ["microservicios containerizados", "CI/CD pipelines", "multi-tier applications"],
+        "related_services": ["ECR", "VPC", "ALB", "CloudWatch", "IAM", "Auto Scaling"],
+        "class_contexts": {
+          "fundamental": "Introducción a Contenedores con Amazon ECS",
+          "intermediate": "Arquitecturas de Microservicios con ECS",
+          "advanced": "Orquestación Avanzada de Contenedores"
+        }
+      }
+    },
+    "storage": {
+      "s3": {
+        "name": "Amazon Simple Storage Service",
+        "category": "Almacenamiento de Objetos",
+        "description": "Servicio de almacenamiento de objetos con escalabilidad, disponibilidad y seguridad",
+        "key_concepts": ["buckets", "objetos", "clases de almacenamiento", "lifecycle policies", "versionado", "replicación"],
+        "use_cases": ["backup", "data archiving", "static website hosting", "data lakes", "content distribution"],
+        "architectures": ["data lakes", "backup solutions", "static web hosting", "hybrid cloud"],
+        "related_services": ["CloudFront", "Lambda", "Glacier", "IAM", "VPC Endpoints"],
+        "class_contexts": {
+          "fundamental": "Almacenamiento en la Nube con Amazon S3",
+          "intermediate": "Estrategias de Almacenamiento y Lifecycle con S3",
+          "advanced": "Arquitecturas de Data Lake con S3"
+        }
+      },
+      "ebs": {
+        "name": "Amazon Elastic Block Store",
+        "category": "Almacenamiento en Bloque",
+        "description": "Almacenamiento en bloque persistente y de alto rendimiento para EC2",
+        "key_concepts": ["volúmenes", "snapshots", "tipos de volumen", "encryption", "IOPS"],
+        "use_cases": ["bases de datos", "file systems", "boot volumes", "enterprise applications"],
+        "architectures": ["bases de datos de alto rendimiento", "aplicaciones enterprise", "backup strategies"],
+        "related_services": ["EC2", "KMS", "CloudWatch", "Data Lifecycle Manager"],
+        "class_contexts": {
+          "fundamental": "Almacenamiento Persistente con Amazon EBS",
+          "intermediate": "Optimización de Performance en EBS",
+          "advanced": "Estrategias de Backup y Recovery con EBS"
+        }
+      }
+    },
+    "database": {
+      "rds": {
+        "name": "Amazon Relational Database Service",
+        "category": "Base de Datos Relacional",
+        "description": "Servicio de base de datos relacional administrado que simplifica configuración y mantenimiento",
+        "key_concepts": ["DB instances", "multi-AZ", "read replicas", "automated backups", "parameter groups"],
+        "use_cases": ["aplicaciones web", "e-commerce", "ERP", "CRM"],
+        "architectures": ["aplicaciones de 3 capas", "microservicios con DB", "disaster recovery"],
+        "related_services": ["VPC", "CloudWatch", "KMS", "IAM", "Parameter Store"],
+        "class_contexts": {
+          "fundamental": "Bases de Datos Relacionales con Amazon RDS",
+          "intermediate": "Alta Disponibilidad y Performance en RDS",
+          "advanced": "Estrategias de Escalabilidad con RDS"
+        }
+      },
+      "dynamodb": {
+        "name": "Amazon DynamoDB",
+        "category": "Base de Datos NoSQL",
+        "description": "Base de datos NoSQL completamente administrada con rendimiento predecible",
+        "key_concepts": ["tablas", "partition key", "sort key", "GSI", "LSI", "streams", "DAX"],
+        "use_cases": ["aplicaciones móviles", "gaming", "IoT", "real-time analytics"],
+        "architectures": ["serverless applications", "real-time analytics", "gaming leaderboards"],
+        "related_services": ["Lambda", "API Gateway", "Kinesis", "CloudWatch", "IAM"],
+        "class_contexts": {
+          "fundamental": "Bases de Datos NoSQL con DynamoDB",
+          "intermediate": "Modelado de Datos en DynamoDB",
+          "advanced": "Arquitecturas Serverless con DynamoDB"
+        }
+      }
+    },
+    "networking": {
+      "vpc": {
+        "name": "Amazon Virtual Private Cloud",
+        "category": "Redes",
+        "description": "Red virtual aislada lógicamente donde puedes lanzar recursos AWS",
+        "key_concepts": ["subnets", "route tables", "internet gateway", "NAT gateway", "security groups", "NACLs"],
+        "use_cases": ["aislamiento de red", "arquitecturas híbridas", "multi-tier applications"],
+        "architectures": ["3-tier architecture", "hub and spoke", "transit gateway", "hybrid connectivity"],
+        "related_services": ["EC2", "RDS", "ELB", "Route 53", "Direct Connect", "VPN"],
+        "class_contexts": {
+          "fundamental": "Redes Virtuales con Amazon VPC",
+          "intermediate": "Arquitecturas de Red Multi-Tier",
+          "advanced": "Conectividad Híbrida y Transit Gateway"
+        }
+      },
+      "route53": {
+        "name": "Amazon Route 53",
+        "category": "DNS",
+        "description": "Servicio DNS escalable y de alta disponibilidad",
+        "key_concepts": ["hosted zones", "record types", "routing policies", "health checks"],
+        "use_cases": ["domain registration", "DNS routing", "traffic management", "failover"],
+        "architectures": ["multi-region failover", "weighted routing", "geolocation routing"],
+        "related_services": ["CloudFront", "ELB", "S3", "CloudWatch"],
+        "class_contexts": {
+          "fundamental": "Gestión de DNS con Route 53",
+          "intermediate": "Estrategias de Routing y Failover",
+          "advanced": "DNS Avanzado y Traffic Management"
+        }
+      }
+    },
+    "messaging": {
+      "sns": {
+        "name": "Amazon Simple Notification Service",
+        "category": "Mensajería",
+        "description": "Servicio de mensajería pub/sub completamente administrado",
+        "key_concepts": ["topics", "subscriptions", "publishers", "subscribers", "message filtering"],
+        "use_cases": ["notificaciones push", "alertas", "fan-out messaging", "application decoupling"],
+        "architectures": ["event-driven architecture", "microservicios desacoplados", "notification systems"],
+        "related_services": ["SQS", "Lambda", "CloudWatch", "S3", "EC2"],
+        "class_contexts": {
+          "fundamental": "Mensajería Pub/Sub con Amazon SNS",
+          "intermediate": "Arquitecturas Event-Driven con SNS",
+          "advanced": "Patrones de Mensajería Avanzados"
+        }
+      },
+      "sqs": {
+        "name": "Amazon Simple Queue Service",
+        "category": "Colas de Mensajes",
+        "description": "Servicio de colas de mensajes completamente administrado",
+        "key_concepts": ["queues", "messages", "visibility timeout", "dead letter queues", "FIFO"],
+        "use_cases": ["desacoplamiento de aplicaciones", "procesamiento asíncrono", "batch processing"],
+        "architectures": ["producer-consumer", "microservicios desacoplados", "batch processing"],
+        "related_services": ["SNS", "Lambda", "EC2", "ECS", "CloudWatch"],
+        "class_contexts": {
+          "fundamental": "Colas de Mensajes con Amazon SQS",
+          "intermediate": "Patrones de Desacoplamiento con SQS",
+          "advanced": "Procesamiento Asíncrono a Escala"
+        }
+      },
+      "eventbridge": {
+        "name": "Amazon EventBridge",
+        "category": "Event Bus",
+        "description": "Bus de eventos serverless para conectar aplicaciones con datos de diversas fuentes",
+        "key_concepts": ["event bus", "rules", "targets", "schemas", "patterns"],
+        "use_cases": ["integración de aplicaciones", "workflows", "monitoring", "automation"],
+        "architectures": ["event-driven architecture", "serverless workflows", "integration patterns"],
+        "related_services": ["Lambda", "SNS", "SQS", "Step Functions", "API Gateway"],
+        "class_contexts": {
+          "fundamental": "Event Bus con Amazon EventBridge",
+          "intermediate": "Arquitecturas Event-Driven Avanzadas",
+          "advanced": "Orquestación de Eventos Empresariales"
+        }
+      }
+    },
+    "api": {
+      "apigateway": {
+        "name": "Amazon API Gateway",
+        "category": "APIs",
+        "description": "Servicio completamente administrado para crear, publicar y gestionar APIs",
+        "key_concepts": ["REST APIs", "HTTP APIs", "WebSocket APIs", "stages", "throttling", "authorization"],
+        "use_cases": ["APIs RESTful", "backends serverless", "mobile backends", "microservicios"],
+        "architectures": ["serverless APIs", "microservicios gateway", "mobile backends"],
+        "related_services": ["Lambda", "Cognito", "CloudWatch", "WAF", "CloudFront"],
+        "class_contexts": {
+          "fundamental": "APIs RESTful con API Gateway",
+          "intermediate": "Arquitecturas de Microservicios con API Gateway",
+          "advanced": "Gestión Avanzada de APIs y Seguridad"
+        }
+      }
+    },
+    "monitoring": {
+      "cloudwatch": {
+        "name": "Amazon CloudWatch",
+        "category": "Monitoreo",
+        "description": "Servicio de monitoreo y observabilidad para recursos y aplicaciones AWS",
+        "key_concepts": ["metrics", "alarms", "logs", "dashboards", "events", "insights"],
+        "use_cases": ["monitoreo de infraestructura", "alertas", "troubleshooting", "optimization"],
+        "architectures": ["observability stack", "alerting systems", "log aggregation"],
+        "related_services": ["EC2", "Lambda", "RDS", "SNS", "Auto Scaling"],
+        "class_contexts": {
+          "fundamental": "Monitoreo con Amazon CloudWatch",
+          "intermediate": "Observabilidad y Alertas Avanzadas",
+          "advanced": "Estrategias de Monitoreo Empresarial"
+        }
+      }
+    },
+    "security": {
+      "iam": {
+        "name": "AWS Identity and Access Management",
+        "category": "Seguridad e Identidad",
+        "description": "Servicio para gestionar acceso a servicios y recursos AWS de forma segura",
+        "key_concepts": ["users", "groups", "roles", "policies", "MFA", "federation"],
+        "use_cases": ["control de acceso", "autenticación", "autorización", "compliance"],
+        "architectures": ["least privilege", "role-based access", "federated identity"],
+        "related_services": ["Cognito", "STS", "Organizations", "CloudTrail"],
+        "class_contexts": {
+          "fundamental": "Gestión de Identidad y Acceso con IAM",
+          "intermediate": "Estrategias de Seguridad con IAM",
+          "advanced": "IAM Avanzado y Federación de Identidades"
+        }
+      }
+    }
+  },
+  "architectural_patterns": {
+    "serverless": {
+      "description": "Arquitectura sin servidor utilizando servicios completamente administrados",
+      "key_services": ["Lambda", "API Gateway", "DynamoDB", "S3", "SNS", "SQS"],
+      "use_cases": ["aplicaciones web", "APIs", "procesamiento de datos", "automation"],
+      "class_context": "Arquitecturas Serverless en AWS"
+    },
+    "microservices": {
+      "description": "Arquitectura de microservicios con servicios desacoplados",
+      "key_services": ["ECS", "API Gateway", "RDS", "DynamoDB", "SNS", "SQS", "Lambda"],
+      "use_cases": ["aplicaciones enterprise", "e-commerce", "platforms"],
+      "class_context": "Arquitecturas de Microservicios en AWS"
+    },
+    "event_driven": {
+      "description": "Arquitectura basada en eventos para desacoplamiento y escalabilidad",
+      "key_services": ["EventBridge", "SNS", "SQS", "Lambda", "Kinesis"],
+      "use_cases": ["real-time processing", "workflow automation", "integration"],
+      "class_context": "Arquitecturas Event-Driven en AWS"
+    },
+    "three_tier": {
+      "description": "Arquitectura clásica de 3 capas: presentación, lógica y datos",
+      "key_services": ["ELB", "EC2", "RDS", "S3", "CloudFront"],
+      "use_cases": ["aplicaciones web tradicionales", "e-commerce", "portals"],
+      "class_context": "Arquitecturas Multi-Tier en AWS"
+    },
+    "data_lake": {
+      "description": "Arquitectura para almacenamiento y análisis de grandes volúmenes de datos",
+      "key_services": ["S3", "Glue", "Athena", "EMR", "Redshift", "Kinesis"],
+      "use_cases": ["analytics", "machine learning", "business intelligence"],
+      "class_context": "Arquitecturas de Data Lake en AWS"
+    }
+  },
+  "confidence_factors": {
+    "service_match": 0.4,
+    "architecture_pattern": 0.3,
+    "use_case_alignment": 0.2,
+    "keyword_density": 0.1
+  }
+}
